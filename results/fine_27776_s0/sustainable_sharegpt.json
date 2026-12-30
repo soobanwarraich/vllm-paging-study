@@ -1,0 +1,22 @@
+{
+ "paged": {
+  "rate": 7.305382522737077,
+  "flag": "ok"
+ },
+ "orca_oracle": {
+  "rate": 5.946548075388511,
+  "flag": "ok"
+ },
+ "orca_pow2": {
+  "rate": 5.070098189337532,
+  "flag": "ok"
+ },
+ "orca_max": {
+  "rate": 3.1537845853290407,
+  "flag": "ok"
+ },
+ "static_max": {
+  "rate": 0.9978152193259895,
+  "flag": "ok"
+ }
+}

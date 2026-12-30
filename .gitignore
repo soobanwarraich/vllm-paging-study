@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+/data/
+*.zip
+*.safetensors
+*.bin
+*.pt
+.env
+.cache/
+/demo_synthetic/

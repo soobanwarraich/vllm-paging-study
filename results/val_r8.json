@@ -1,0 +1,11 @@
+{
+ "rate": 8.0,
+ "requests": 1883,
+ "finished": 1883,
+ "unfinished_or_failed": 0,
+ "mean_norm_latency_s_per_token": 0.9982613459945237,
+ "mean_norm_latency_finished_only": 0.9982613459945237,
+ "output_tokens_per_s": 1307.415259946224,
+ "wrong_completion_token_count": 0,
+ "wall_s": 507.3
+}

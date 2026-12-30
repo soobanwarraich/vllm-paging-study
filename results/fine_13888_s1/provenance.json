@@ -1,0 +1,30 @@
+{
+ "provenance": {
+  "workload": "data/sharegpt.jsonl",
+  "synthetic": false,
+  "step_model_calibrated": true
+ },
+ "step_model": {
+  "t0": 0.01192488687593407,
+  "c_prefill": 7.82806364415807e-05,
+  "c_decode": 6.542811796379186e-05,
+  "c_kv": 7.241818389835426e-07,
+  "calibrated": true
+ },
+ "args": {
+  "workload": "data/sharegpt.jsonl",
+  "second_workload": "data/alpaca.jsonl",
+  "out": "results/fine_13888_s1",
+  "capacity": 13888,
+  "duration": 600.0,
+  "rates": "0.25,0.5,0.75,1,1.5,2,2.5,3,3.5,4,5,6,7,8,10,12,16",
+  "fixed_rate": 4.0,
+  "threshold": 1.0,
+  "step_model": "results/step_model.json",
+  "allocator": "firstfit",
+  "seed": 1,
+  "block_size": 64,
+  "drain": 100.0,
+  "only": "latency"
+ }
+}
